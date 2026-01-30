@@ -5,9 +5,7 @@
     "author": "Ravindu Gunawardana",
     "license": "LGPL-3",
     "depends": ["mrp", "mrp_repair"],
-    "data": [
-        "views/mrp_repair_views.xml",
-    ],
+    "data": [],
     "installable": True,
     "application": False,
 }
